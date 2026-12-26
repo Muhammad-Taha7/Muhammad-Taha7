@@ -11,11 +11,11 @@ I’m **Taha**, a computer science student building web and desktop apps. I enjo
 
 ## Selected projects
 
-- **[InkSphere](https://github.com/Muhammad-Taha7/InkSphere)** — A MERN publishing platform with rich text editing, Cloudinary image uploads, search and real-time activity updates.
+- **[InkSphere](https://github.com/Muhammad-Taha7/InkSphere)** — A MERN publishing platform with rich text editing, Cloudinary image uploads, search and real-time activity updates. [Explore InkSphere](https://inksphere-nine.vercel.app/)
 
 - **[Care Pharmacy](https://github.com/Muhammad-Taha7/Care-Pharmacy-Management-System-with-Alert-System)** — A desktop point-of-sale and inventory system for pharmacists, built with Electron, React, TypeScript and Node.js.
 
-- **[TalkSphere](https://github.com/Muhammad-Taha7/TalkSphere)** — A Firebase chat app with live presence, status updates and Google sign-in across mobile and desktop.
+- **[TalkSphere](https://github.com/Muhammad-Taha7/TalkSphere)** — A Firebase chat app with live presence, status updates and Google sign-in across mobile and desktop. [Open TalkSphere](https://talk-sphere-delta.vercel.app/)
 
 - **[FightFlex](https://github.com/Muhammad-Taha7/FightFlex-Store)** — A MERN storefront for browsing and shopping for sports and fitness gear.
 
